@@ -1,24 +1,14 @@
-# README
+# Kittens
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A beginner Rails project that demonstrates:
 
-Things you may want to cover:
+- RESTful routing (7 actions)
+- full CRUD with shared form partials
+- flash messages and validations
+- basic HTML views
+- JSON API responses (index, show)
+- content negotiation via Accept headers
+- API testing with HTTParty
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+The app is built in the context of The Odin Project Ruby on Rails Course:
+https://www.theodinproject.com/lessons/ruby-on-rails-kittens-api
