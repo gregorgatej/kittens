@@ -1,10 +1,10 @@
 # Kittens
 
-A beginner Rails project that demonstrates:
+A beginner Rails project that can be used to demonstrate:
 
 - RESTful routing (7 actions)
 - full CRUD with shared form partials
-- flash messages and validations
+- flash messages
 - basic HTML views
 - JSON API responses (index, show)
 - content negotiation via Accept headers
